@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test outputs
+test_output/*.pdf
+test_output/*.docx
+test_output/*.pptx
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
